@@ -1,47 +1,51 @@
+# MT APP — Organizador de Declaração de Imposto de Renda
 
-# MT APP - Organizador de Declaração de Imposto de Renda
+Ferramenta para organizar, em um só lugar, os dados e documentos necessários para a declaração anual de Imposto de Renda: informações pessoais, informes de rendimentos bancários e comprovantes mensais (holerites e notas). A ideia é deixar tudo centralizado antes de preencher a declaração oficial, reduzindo erros e retrabalho.
 
+> **Atenção:** este repositório contém apenas a documentação do projeto. **O código-fonte do aplicativo não está aqui** — os únicos arquivos versionados são este README e a licença. Não há demo online nem instalador neste repositório.
 
-O MT APP é uma ferramenta intuitiva e eficiente desenvolvida para simplificar e organizar o processo de coleta de informações para a declaração anual de Imposto de Renda. Com uma interface clara e seções dedicadas, o aplicativo permite que o usuário centralize todos os dados necessários – desde informações pessoais e bancárias até rendimentos e notas fiscais – garantindo maior precisão e agilidade no momento de preencher a declaração oficial.
+## Capturas do aplicativo
 
-Este projeto visa facilitar a vida do contribuinte, minimizando a chance de erros e otimizando o tempo gasto na organização dos documentos fiscais.
+As capturas abaixo são do autor e mostram as três seções principais:
 
+### Dados do titular
 
+![Tela de dados do titular](docs/screenshots/01-dados-do-titular.png)
 
-## Screenshots
+### Informes de rendimentos bancários
 
-![Titular](https://i.postimg.cc/rFJv3MKh/Captura-de-tela-2025-06-18-001151.png)
+![Tela de informes de rendimentos](docs/screenshots/02-informes-de-rendimentos.png)
 
-![Informes](https://i.postimg.cc/26G63g02/Captura-de-tela-2025-06-18-000420.png)
+### Notas e holerites
 
-![Notas](https://i.postimg.cc/kXB4X1Kv/Captura-de-tela-2025-06-18-000424.png)
+![Tela de notas e holerites](docs/screenshots/03-notas-e-holerites.png)
 
+## Funcionalidades (conforme a documentação do projeto)
 
-## Autores
+- **Dados do titular:** nome, CPF, data de nascimento, título de eleitor, contato e endereço; indicação de cônjuge, dependentes e residência no exterior; e campo para sinalizar alterações em relação à declaração do ano anterior.
+- **Informes de rendimentos bancários:** cadastro de múltiplos bancos com os valores atuais, cálculo do total dos rendimentos declarados e anexo de PDFs dos informes ou extratos.
+- **Notas bancárias e holerites:** registro mensal de entradas (receitas), com data, categoria (ex.: "HOLERITE") e valor, para organizar os comprovantes ao longo do ano.
 
-- [@math4ez](https://www.github.com/math4ez)
+## Como usar
 
+Não há como executar o aplicativo a partir deste repositório, pois o código-fonte não foi versionado. Para torná-lo utilizável, o próximo passo é subir o código do aplicativo (ou indicar onde ele está hospedado) e documentar aqui como rodar e instalar.
 
-## Funcionalidades Principais
+## Estrutura de arquivos
 
-O MT APP oferece as seguintes seções para uma organização completa:
+```text
+Organizador-de-Declaracao-de-Imposto-de-Renda/
+├── README.md
+├── LICENSE
+└── docs/
+    └── screenshots/   # Capturas do aplicativo (ver "Capturas do aplicativo")
+```
 
-- DADOS DO TITULAR:
+## Limitações e observações
 
-Preenchimento e visualização de informações pessoais do declarante (nome, CPF, data de nascimento, título de eleitor).
-Registro de dados de contato e endereço.
-Indicação de status como cônjuge, dependentes e residência no exterior.
-Campo para sinalizar alterações em relação à declaração do ano anterior.
+- **Sem código-fonte, sem demo e sem instalador** neste repositório: o conteúdo aqui é descritivo.
+- Este aplicativo **não envia a declaração nem substitui o programa da Receita Federal** — ele apenas organiza os dados e documentos para o preenchimento.
+- Os dados tratados aqui são sensíveis (CPF, rendimentos, extratos). Qualquer versão futura do aplicativo deve guardar esses dados localmente e nunca enviá-los para servidores sem consentimento.
 
-- INFORMES DE RENDIMENTOS BANCÁRIOS:
+## Autor
 
-Cadastro de múltiplos bancos com seus respectivos valores atuais.
-Cálculo do valor total dos rendimentos bancários declarados.
-Opção para anexar arquivos PDF dos informes de rendimento ou extratos bancários, como topazao_2025.pdf.
-
-- NOTAS BANCÁRIAS OU EXTRATO DE HOLERITES:
-
-Registro detalhado de entradas (receitas) mensais.
-Campos para data, categoria (ex: "HOLERITE") e valor da entrada.
-Ideal para organizar os comprovantes de rendimentos ao longo do ano.
-
+[Matheus Brasil](https://github.com/math4ez)
